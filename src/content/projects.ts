@@ -37,7 +37,6 @@ export const projects: Project[] = [
     stack: ["Next.js", "TypeScript", "Tailwind CSS", "React Query", "Zod"],
     category: "web",
     href: "https://mage-its.id",
-    featured: true,
   },
   {
     id: "neonatalvision",
@@ -48,7 +47,6 @@ export const projects: Project[] = [
     stack: ["EfficientNet-B7", "PyTorch", "React"],
     category: "ai",
     href: "https://neonatalvision-dashboard.vercel.app",
-    featured: true,
   },
   {
     id: "sadayana",
@@ -257,4 +255,98 @@ export const projects: Project[] = [
     stack: ["Node.js", "TypeScript", "MCP", "Zod"],
     category: "ai",
   },
+  {
+    id: "usv-perception",
+    title: "USV Perception System",
+    org: "Barunastra ITS Roboboat · KKI 2026",
+    description:
+      "Pure-reactive sensor fusion for an unmanned surface vehicle in the VRX Gazebo simulator: YOLOv8 detects and classifies maritime objects such as buoys while LiDAR range constraints drive obstacle avoidance.",
+    stack: ["Python", "ROS 2", "OpenCV", "YOLOv8", "LiDAR"],
+    category: "robotics",
+    badge: "Grand Champion",
+  },
+  {
+    id: "djpi-perjadin",
+    title: "DJPI Perjadin",
+    org: "Ministry of Public Works",
+    description:
+      "Foundation of an official-travel administration app: multi-role authentication and authorisation, dashboard, mail sender, log viewer, reusable upload storage and a Docker development environment.",
+    stack: ["Laravel 12", "Inertia.js", "Vue 3", "Vuetify 4"],
+    category: "web",
+  },
+  {
+    id: "edps",
+    title: "E-DPS V2",
+    org: "Ministry of Public Works · Ministry of Marine Affairs and Fisheries",
+    description: "Second version of the E-DPS platform with Laravel API backends, delivered for two ministries.",
+    stack: ["Laravel", "PHP", "Tailwind CSS"],
+    category: "web",
+  },
+  {
+    id: "vival",
+    title: "Vival",
+    org: "DJPS web and API",
+    description: "Laravel API and a Nuxt (TypeScript) web front end for the Vival platform.",
+    stack: ["Laravel", "Nuxt", "TypeScript", "Zod"],
+    category: "web",
+  },
+  {
+    id: "scpv2",
+    title: "Sales Canvas Platform V2",
+    org: "Cubiconia",
+    description: "Backend (Laravel) and front end (Nuxt, TypeScript) for the second version of a sales platform.",
+    stack: ["Laravel", "Nuxt", "TypeScript"],
+    category: "web",
+  },
+  {
+    id: "profit-sharing",
+    title: "Profit-Sharing Engine",
+    org: "Cubiconia technical test",
+    description:
+      "Admins configure profit-sharing rules and every completed transaction is distributed to investors automatically under the rule active at that moment, without ever shifting already-settled transactions.",
+    stack: ["TypeScript", "Node.js"],
+    category: "web",
+    href: "https://github.com/ahnafyura/Cubiconia-Technical-Test",
+  },
+  {
+    id: "cryptodash",
+    title: "CryptoDash v2",
+    description: "Live crypto prices and an honest BTC 24-hour projection with calibrated uncertainty.",
+    stack: ["TypeScript", "Forecasting"],
+    category: "ai",
+    href: "https://github.com/ahnafyura/cryptodash-v2",
+  },
+  {
+    id: "gaotek-chatbot",
+    title: "Internal AI Chatbot",
+    org: "GAOTek Inc.",
+    description:
+      "AI-powered chatbot for internal use, with NLP and an optimised web-scraping module that feeds the conversational interface.",
+    stack: ["Python", "NLP", "Web scraping"],
+    category: "ai",
+  },
+  {
+    id: "turtlesim-circle",
+    title: "Circle Turtles",
+    org: "ROS 2 demo simulation",
+    description: "Turtlesim demo where turtles drive circles with ROS 2, from the Barunastra internship.",
+    stack: ["ROS 2", "Python"],
+    category: "robotics",
+    href: "https://github.com/ahnafyura/turtlesim-circle",
+  },
+  {
+    id: "stack2026",
+    title: "STACK 2026 Hackathon",
+    org: "GDGoC ITB · Smarter Campus and Learning",
+    description: "Hackathon entry for Case 1, Smarter Campus and Learning.",
+    stack: ["Hackathon"],
+    category: "ai",
+  },
 ];
+
+/** The six projects shown on the home page, in display order. */
+export const featuredIds = ["nsrf", "barunastra-web", "usv-perception", "dci", "mage12", "sadayana"] as const;
+
+export const featuredProjects: Project[] = featuredIds
+  .map((id) => projects.find((p) => p.id === id))
+  .filter((p): p is Project => Boolean(p));

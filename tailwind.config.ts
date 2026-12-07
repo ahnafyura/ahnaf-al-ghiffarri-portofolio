@@ -16,6 +16,7 @@ const config: Config = {
       fontFamily: {
         display: ["var(--font-display)", "Georgia", "serif"],
         sans: ["var(--font-sans)", "system-ui", "sans-serif"],
+        mono: ["var(--font-mono)", "ui-monospace", "monospace"],
       },
       backgroundImage: {
         aurora: "linear-gradient(100deg, #8ec1ff 0%, #b3d4ff 45%, #d6e5ff 100%)",

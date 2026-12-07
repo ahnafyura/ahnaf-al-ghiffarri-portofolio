@@ -42,3 +42,16 @@ export interface SocialLink {
   label: string;
   href: string;
 }
+
+export type ResearchKind = "paper" | "teaching" | "tooling" | "study";
+
+export interface ResearchItem {
+  id: string;
+  title: string;
+  kind: ResearchKind;
+  org: string;
+  description: string;
+  tags: string[];
+  href?: string;
+  highlight?: boolean;
+}

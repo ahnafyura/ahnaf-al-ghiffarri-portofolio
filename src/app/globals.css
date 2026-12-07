@@ -11,10 +11,20 @@ html {
   scroll-padding-top: 5.5rem;
 }
 
+/* One continuous page-wide gradient: soft blobs on a pale blue base, so no section looks cut off. */
 body {
-  @apply bg-cream font-sans text-ink antialiased;
+  @apply font-sans text-ink antialiased;
   text-rendering: optimizeLegibility;
   overflow-x: clip;
+  background-color: #eaf2ff;
+  background-image:
+    radial-gradient(70rem 46rem at 50% -8rem, rgba(59, 130, 246, 0.4), transparent 72%),
+    radial-gradient(54rem 40rem at 108% 14%, rgba(56, 189, 248, 0.26), transparent 70%),
+    radial-gradient(50rem 40rem at -10% 34%, rgba(99, 102, 241, 0.16), transparent 70%),
+    radial-gradient(56rem 44rem at 105% 58%, rgba(56, 189, 248, 0.2), transparent 70%),
+    radial-gradient(54rem 42rem at -8% 82%, rgba(59, 130, 246, 0.2), transparent 70%),
+    radial-gradient(60rem 40rem at 50% 104%, rgba(37, 99, 235, 0.22), transparent 70%);
+  background-repeat: no-repeat;
 }
 
 ::selection {
@@ -30,7 +40,7 @@ body {
     @apply py-20 sm:py-28;
   }
   .eyebrow {
-    @apply font-sans text-xs font-medium uppercase tracking-[0.18em] text-mute;
+    @apply font-mono text-[0.8rem] font-medium text-mute;
   }
   .glass {
     @apply border border-white/70 bg-white/60 shadow-[0_10px_40px_-12px_rgba(20,60,160,0.25)] backdrop-blur-xl;

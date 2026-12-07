@@ -1,7 +1,9 @@
 import Image from "next/image";
 import type { Project } from "@/lib/types";
 
-export function ProjectCard({ project: p }: { project: Project }) {
+const catLabel = { web: "Web", ai: "AI", robotics: "Robotics" } as const;
+
+export function ProjectCard({ project: p, showCategory = false }: { project: Project; showCategory?: boolean }) {
   const body = (
     <>
       <div className="relative aspect-[16/9] overflow-hidden rounded-2xl bg-aurora">
@@ -18,6 +20,11 @@ export function ProjectCard({ project: p }: { project: Project }) {
             <span className="max-w-[85%] rounded-2xl bg-white px-4 py-2.5 text-center text-sm font-medium shadow-[0_6px_20px_-8px_rgba(17,17,17,0.25)]">
               {p.title}
             </span>
+          </span>
+        )}
+        {showCategory && (
+          <span className="absolute bottom-3 right-3 rounded-full bg-white/80 px-2.5 py-0.5 font-mono text-[0.7rem] text-ink backdrop-blur">
+            {catLabel[p.category]}
           </span>
         )}
         {p.badge && (

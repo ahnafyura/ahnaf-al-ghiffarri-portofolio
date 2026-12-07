@@ -4,7 +4,7 @@ import { SectionTitle } from "@/components/ui/SectionTitle";
 export function Achievements() {
   return (
     <section id="achievements" aria-labelledby="ach-title" className="container-x section-y">
-      <SectionTitle eyebrow="Honours and awards" lead="Recognition," accent="earned." id="ach-title" />
+      <SectionTitle n="06" eyebrow="Honours and awards" lead="Recognition," accent="earned." id="ach-title" />
 
       <ul className="grid gap-3 sm:grid-cols-2">
         {awards.map((a, i) => (

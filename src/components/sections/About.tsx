@@ -28,30 +28,39 @@ function highlight(text: string) {
 
 export function About() {
   return (
-    <section id="about" aria-labelledby="about-title" className="container-x section-y">
-      <SectionTitle eyebrow="About" lead="Computer Engineering," accent="applied." id="about-title" />
+    <section id="about" aria-labelledby="about-title" className="container-x pb-10 pt-6 sm:pt-10">
+      <SectionTitle
+        n="01"
+        eyebrow="About"
+        lead="Computer Engineering,"
+        accent="applied."
+        id="about-title"
+        align="center"
+      />
 
-      <div className="grid items-start gap-10 lg:grid-cols-[1.4fr_1fr]">
-        <p data-reveal className="text-xl leading-[1.7] text-ink/85 sm:text-2xl sm:leading-[1.65]">
-          {highlight(profile.summary)}
-        </p>
+      <p
+        data-reveal
+        lang="en"
+        className="mx-auto max-w-3xl text-justify text-lg leading-[1.75] text-ink/85 [hyphens:auto] sm:text-xl sm:leading-[1.75]"
+      >
+        {highlight(profile.summary)}
+      </p>
 
-        <dl className="grid grid-cols-3 gap-3 lg:grid-cols-1">
-          {profile.stats.map((s, i) => (
-            <div
-              key={s.label}
-              data-reveal
-              style={{ "--d": `${i * 120}ms` } as React.CSSProperties}
-              className="rounded-3xl border border-line bg-paper p-4 sm:p-6"
-            >
-              <dd className="font-display text-4xl italic aurora-text sm:text-6xl">
-                <Counter value={s.value} prefix={s.prefix} suffix={s.suffix} />
-              </dd>
-              <dt className="mt-1 text-xs text-mute sm:text-sm">{s.label}</dt>
-            </div>
-          ))}
-        </dl>
-      </div>
+      <dl className="mx-auto mt-12 grid max-w-3xl grid-cols-3 gap-3 sm:gap-5">
+        {profile.stats.map((s, i) => (
+          <div
+            key={s.label}
+            data-reveal
+            style={{ "--d": `${i * 120}ms` } as React.CSSProperties}
+            className="rounded-3xl border border-line bg-paper/80 p-4 text-center sm:p-6"
+          >
+            <dd className="font-display text-4xl italic aurora-text sm:text-6xl">
+              <Counter value={s.value} prefix={s.prefix} suffix={s.suffix} />
+            </dd>
+            <dt className="mt-1 text-xs text-mute sm:text-sm">{s.label}</dt>
+          </div>
+        ))}
+      </dl>
     </section>
   );
 }

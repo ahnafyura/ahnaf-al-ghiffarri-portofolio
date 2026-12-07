@@ -6,7 +6,7 @@ import { SectionTitle } from "@/components/ui/SectionTitle";
 export function Skills() {
   return (
     <section id="skills" aria-labelledby="skills-title" className="container-x pb-20 sm:pb-28">
-      <SectionTitle eyebrow="Toolbox" lead="Tools I reach" accent="for." id="skills-title" />
+      <SectionTitle n="02" eyebrow="Toolbox" lead="Tools I reach" accent="for." id="skills-title" />
 
       <div className="space-y-3">
         {skills.map((g, idx) => (
@@ -16,7 +16,7 @@ export function Skills() {
             style={{ "--d": `${idx * 90}ms` } as CSSProperties}
             className="marquee-pause flex items-center overflow-hidden rounded-full border border-line bg-paper p-1.5"
           >
-            <h3 className="z-10 shrink-0 rounded-full bg-ink px-4 py-2.5 text-[0.62rem] font-medium uppercase tracking-[0.16em] text-paper sm:px-6 sm:text-xs">
+            <h3 className="z-10 shrink-0 rounded-full bg-ink px-4 py-2.5 font-mono text-[0.72rem] font-medium text-paper sm:px-6 sm:text-[0.8rem]">
               {g.label}
             </h3>
             <div className="relative min-w-0 flex-1 overflow-hidden [mask-image:linear-gradient(90deg,transparent,#000_7%,#000_93%,transparent)]">

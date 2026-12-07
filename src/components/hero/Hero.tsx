@@ -12,11 +12,8 @@ export function Hero() {
   const n = pinnedRepos.length;
 
   return (
-    <section id="top" className="relative overflow-hidden pb-6 pt-24 sm:pt-28">
-      <div
-        aria-hidden
-        className="pointer-events-none absolute inset-x-0 top-0 h-[75%] bg-[radial-gradient(60%_65%_at_50%_0%,rgba(59,130,246,0.38),rgba(56,189,248,0.2)_55%,transparent_80%)]"
-      />
+    <section id="top" className="relative overflow-x-clip pb-10 pt-24 sm:pt-28">
+      <div aria-hidden className="hidden" />
 
       <HeroMotion>
         <div className="container-x relative text-center">
@@ -25,30 +22,26 @@ export function Hero() {
           </p>
 
           <h1 className="mx-auto mt-6 max-w-4xl font-display text-[2.35rem] leading-[1.02] tracking-tight min-[400px]:text-[2.9rem] sm:text-7xl lg:text-[5rem]">
-            <span className="hero-word" style={word(0)}>Building</span>{" "}
-            <span className="hero-word" style={word(1)}>systems</span>{" "}
-            <span className="hero-word" style={word(2)}>that</span>
+            <span className="hero-word" style={word(0)}>
+              Building
+            </span>{" "}
+            <span className="hero-word" style={word(1)}>
+              systems
+            </span>{" "}
+            <span className="hero-word" style={word(2)}>
+              that
+            </span>
             <br />
             <span className="hero-word" style={word(3)}>
               <WarpWord word="see, move" />
             </span>{" "}
-            <span className="hero-word italic" style={word(4)}>&amp;</span>{" "}
-            <span className="hero-word italic" style={word(5)}>scale.</span>
+            <span className="hero-word italic" style={word(4)}>
+              &amp;
+            </span>{" "}
+            <span className="hero-word italic" style={word(5)}>
+              scale.
+            </span>
           </h1>
-
-          <p className="hero-fade mx-auto mt-5 max-w-xl text-base text-mute sm:text-lg" style={{ "--d": "700ms" } as CSSProperties}>
-            I&apos;m {profile.shortName}: a Computer Engineering student who ships Computer Vision for autonomous vessels,
-            live monitoring dashboards and public-sector web platforms.
-          </p>
-
-          <div className="hero-fade mt-8 flex flex-wrap items-center justify-center gap-3" style={{ "--d": "850ms" } as CSSProperties}>
-            <a href={profile.cvPath} download className="btn-brand">
-              Download CV <span aria-hidden>↓</span>
-            </a>
-            <a href="#projects" className="btn-light">
-              View projects <span aria-hidden>→</span>
-            </a>
-          </div>
         </div>
 
         <div
@@ -93,6 +86,18 @@ export function Hero() {
               </a>
             );
           })}
+        </div>
+
+        <div
+          className="hero-fade relative z-30 -mt-6 flex flex-wrap items-center justify-center gap-3 px-5 sm:-mt-10"
+          style={{ "--d": "850ms" } as CSSProperties}
+        >
+          <a href={profile.cvPath} download className="btn-brand">
+            Download CV <span aria-hidden>↓</span>
+          </a>
+          <a href="#projects" className="btn-light">
+            View projects <span aria-hidden>→</span>
+          </a>
         </div>
       </HeroMotion>
     </section>

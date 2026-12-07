@@ -8,9 +8,9 @@ const education = experiences.filter((e) => e.kind === "education");
 
 export function ExperienceSection() {
   return (
-    <section id="experience" aria-labelledby="exp-title" className="bg-paper">
+    <section id="experience" aria-labelledby="exp-title">
       <div className="container-x section-y">
-        <SectionTitle eyebrow="Experience" lead="Where I've" accent="worked." id="exp-title" />
+        <SectionTitle n="05" eyebrow="Experience" lead="Where I've" accent="worked." id="exp-title" />
 
         {/* Work: cards stack on top of each other while scrolling */}
         <div className="space-y-6 pb-6">
