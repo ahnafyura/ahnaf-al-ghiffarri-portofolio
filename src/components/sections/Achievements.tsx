@@ -4,14 +4,14 @@ import { SectionTitle } from "@/components/ui/SectionTitle";
 export function Achievements() {
   return (
     <section id="achievements" aria-labelledby="ach-title" className="container-x section-y">
-      <SectionTitle eyebrow="Honours and awards" id="ach-title">
-        Recognition, <span className="italic aurora-text">earned.</span>
-      </SectionTitle>
+      <SectionTitle eyebrow="Honours and awards" lead="Recognition," accent="earned." id="ach-title" />
 
       <ul className="grid gap-3 sm:grid-cols-2">
-        {awards.map((a) => (
+        {awards.map((a, i) => (
           <li
             key={a.id}
+            data-reveal
+            style={{ "--d": `${(i % 2) * 90}ms` } as React.CSSProperties}
             className={`rounded-2xl border p-5 ${a.highlight ? "border-transparent bg-aurora" : "border-line bg-paper"}`}
           >
             <p className="text-xs text-ink/60">{a.year}</p>

@@ -16,8 +16,8 @@ export default function OpengraphImage() {
           flexDirection: "column",
           justifyContent: "space-between",
           padding: 72,
-          background: "linear-gradient(100deg, #c9ff9e 0%, #c9efd0 45%, #c3dcf3 100%)",
-          color: "#111",
+          background: "linear-gradient(120deg, #1d4ed8 0%, #3b82f6 55%, #38bdf8 100%)",
+          color: "#fff",
         }}
       >
         <div style={{ fontSize: 28, letterSpacing: 4, textTransform: "uppercase", opacity: 0.7 }}>Portfolio</div>

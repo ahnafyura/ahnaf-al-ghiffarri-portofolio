@@ -22,9 +22,7 @@ export function Projects() {
   return (
     <section id="projects" aria-labelledby="projects-title" className="bg-paper">
       <div className="container-x section-y">
-        <SectionTitle eyebrow="Selected work" id="projects-title">
-          Projects I&apos;ve <span className="italic aurora-text">shipped.</span>
-        </SectionTitle>
+        <SectionTitle eyebrow="Selected work" lead="Projects I've" accent="shipped." id="projects-title" />
 
         <div role="group" aria-label="Filter projects" className="mb-10 flex flex-wrap gap-2">
           {filters.map((f) => (
@@ -43,8 +41,8 @@ export function Projects() {
         </div>
 
         <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {shown.map((p) => (
-            <li key={p.id}>
+          {shown.map((p, i) => (
+            <li key={`${active}-${p.id}`} className="pop-in" style={{ "--i": i % 9 } as React.CSSProperties}>
               <ProjectCard project={p} />
             </li>
           ))}

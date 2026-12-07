@@ -12,9 +12,9 @@ export const profile = {
   summary:
     "Computer Engineering undergraduate at Institut Teknologi Sepuluh Nopember (ITS) specialising in Artificial Intelligence, autonomous robotics and full stack web development. I build Computer Vision perception systems for autonomous surface vessels, real-time monitoring dashboards and public-sector web applications.",
   stats: [
-    { label: "Grand Champion", value: "KKI 2026" },
-    { label: "UN AI Hackathon", value: "Top 5" },
-    { label: "Shipped projects", value: "20+" },
+    { label: "Projects shipped", value: 20, prefix: "", suffix: "+" },
+    { label: "Honours and awards", value: 10, prefix: "", suffix: "" },
+    { label: "UN Global AI Hackathon", value: 5, prefix: "Top ", suffix: "" },
   ],
 } as const;
 
