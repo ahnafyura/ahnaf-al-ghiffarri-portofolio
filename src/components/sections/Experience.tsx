@@ -24,7 +24,7 @@ export function ExperienceSection() {
                 <p className="eyebrow">
                   {e.period} · {e.location}
                 </p>
-                <span className="font-display text-3xl italic text-brand/30 sm:text-5xl">0{i + 1}</span>
+                <span className="font-display text-3xl italic text-brand sm:text-5xl">0{i + 1}</span>
               </div>
               <h3 className="mt-3 font-display text-3xl leading-tight sm:text-4xl">{e.role}</h3>
               <p className="text-brand">{e.org}</p>
