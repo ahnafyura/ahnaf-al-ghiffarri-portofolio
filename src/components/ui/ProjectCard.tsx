@@ -48,8 +48,9 @@ export function ProjectCard({ project: p }: { project: Project }) {
   const cls = "group block h-full rounded-3xl border border-line bg-paper p-3 pb-5 transition-shadow hover:shadow-[0_20px_50px_-24px_rgba(17,17,17,0.35)]";
 
   return p.href ? (
-    <a href={p.href} target="_blank" rel="noopener noreferrer" className={cls} aria-label={`${p.title} (opens in a new tab)`}>
+    <a href={p.href} target="_blank" rel="noopener noreferrer" className={cls}>
       {body}
+      <span className="sr-only"> (opens in a new tab)</span>
     </a>
   ) : (
     <div className={cls}>{body}</div>
