@@ -19,7 +19,7 @@ const config: Config = {
         mono: ["var(--font-mono)", "ui-monospace", "monospace"],
       },
       backgroundImage: {
-        "aurora": "linear-gradient(135deg, #c4f98c 0%, #bfe8d4 50%, #bfe0f0 100%)",
+        "aurora": "linear-gradient(100deg, #c9ff9e 0%, #c9efd0 45%, #c3dcf3 100%)",
       },
       keyframes: {
         floaty: {

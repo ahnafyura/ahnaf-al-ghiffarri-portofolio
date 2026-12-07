@@ -14,8 +14,10 @@ export function ProjectCard({ project: p }: { project: Project }) {
             className="object-cover transition-transform duration-500 group-hover:scale-[1.04]"
           />
         ) : (
-          <span className="absolute inset-0 grid place-items-center px-4 text-center font-display text-3xl italic text-ink/80">
-            {p.title}
+          <span className="absolute inset-0 grid place-items-center p-4">
+            <span className="max-w-[85%] rounded-2xl bg-white px-4 py-2.5 text-center text-sm font-medium shadow-[0_6px_20px_-8px_rgba(17,17,17,0.25)]">
+              {p.title}
+            </span>
           </span>
         )}
         {p.badge && (
