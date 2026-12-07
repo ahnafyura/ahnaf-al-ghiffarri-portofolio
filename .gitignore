@@ -31,3 +31,9 @@ yarn-error.log*
 
 # Vercel
 .vercel
+# Rust
+/crates/**/target
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
