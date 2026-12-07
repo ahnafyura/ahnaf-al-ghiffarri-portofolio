@@ -106,7 +106,7 @@ export function HeroMotion({ children }: { children: React.ReactNode }) {
         const o = i * s;
         const z = c[o + 2] ?? 0;
         node.style.transform = `translate(-50%,-50%) translate3d(${c[o]}px, ${c[o + 1]}px, ${z}px) rotateX(${c[o + 3]}deg) rotateY(${c[o + 4]}deg) scale(${c[o + 5]})`;
-        node.style.opacity = String(c[o + 6]);
+        node.style.setProperty("--fade", String(((1 - (c[o + 6] ?? 1)) * 0.85).toFixed(3)));
         node.style.zIndex = z > 0 ? "20" : "5";
       });
       const st = fx.strips();

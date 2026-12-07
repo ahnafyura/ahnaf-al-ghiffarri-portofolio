@@ -108,6 +108,16 @@ body {
   will-change: transform, opacity;
   touch-action: pan-y;
 }
+/* Depth fade uses an overlay, not opacity, so card text keeps full contrast. */
+.orbit-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 6px;
+  background: #e9f1ff;
+  opacity: var(--fade, 0);
+  pointer-events: none;
+}
 @media (max-width: 639px) {
   .orbit-card {
     top: 66%;
@@ -181,7 +191,7 @@ body {
 }
 @supports (animation-timeline: view()) {
   .statement-word {
-    color: rgba(10, 26, 58, 0.14);
+    color: rgba(10, 26, 58, 0.5);
     animation: word-fill linear both;
     animation-timeline: view();
     animation-range: entry calc(8% + var(--i, 0) * 2.2%) entry calc(42% + var(--i, 0) * 2.2%);

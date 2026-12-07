@@ -79,14 +79,13 @@ export function Hero() {
                 target="_blank"
                 rel="noopener noreferrer"
                 draggable={false}
-                aria-label={`${r.name} on GitHub (opens in a new tab)`}
                 className={`orbit-card block w-32 sm:w-60 ${front ? "z-20" : "z-[5]"}`}
                 style={
                   {
                     "--a": `${a}deg`,
                     transform:
                       "translate(-50%,-50%) translate3d(calc(sin(var(--a)) * var(--rx)), 0, calc(cos(var(--a)) * var(--rz))) rotateY(calc(sin(var(--a)) * -32deg))",
-                    opacity: front ? 1 : 0.55,
+                    "--fade": front ? 0 : 0.45,
                   } as CSSProperties
                 }
               >
