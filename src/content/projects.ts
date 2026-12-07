@@ -7,6 +7,7 @@ import type { Project } from "@/lib/types";
 export const projects: Project[] = [
   {
     id: "nsrf",
+    image: "/projects/nsrf.webp",
     title: "NS-RF Regulatory Framework",
     org: "UN Global AI Hackathon 2026",
     description:
@@ -19,6 +20,7 @@ export const projects: Project[] = [
   },
   {
     id: "barunastra-web",
+    image: "/projects/barunastra-web.webp",
     title: "Barunastra ITS Website 2.0",
     org: "ITS Autonomous Vessel Team",
     description:
@@ -30,6 +32,7 @@ export const projects: Project[] = [
   },
   {
     id: "mage12",
+    image: "/projects/mage12.webp",
     title: "MAGE 12 Official Website",
     org: "Department of Computer Engineering ITS",
     description:
@@ -40,6 +43,7 @@ export const projects: Project[] = [
   },
   {
     id: "neonatalvision",
+    image: "/projects/neonatalvision.webp",
     title: "NeonatalVision",
     org: "Neonatal jaundice screening",
     description:
@@ -60,6 +64,7 @@ export const projects: Project[] = [
   },
   {
     id: "lautan",
+    image: "/projects/lautan.webp",
     title: "LAUTAN",
     org: "Ministry of Marine Affairs and Fisheries",
     description:
@@ -80,6 +85,7 @@ export const projects: Project[] = [
   },
   {
     id: "skk-agency",
+    image: "/projects/skk-agency.webp",
     title: "SKK Certification Agency",
     org: "Competency Certification Platform",
     description:
@@ -90,6 +96,7 @@ export const projects: Project[] = [
   },
   {
     id: "pratama",
+    image: "/projects/pratama.webp",
     title: "PRATAMA LMS",
     org: "Continuing Professional Development",
     description:
@@ -137,6 +144,7 @@ export const projects: Project[] = [
   },
   {
     id: "nao-b401",
+    image: "/projects/nao-b401.webp",
     title: "NAO Obstacle Avoidance",
     org: "Lab B401 training",
     description:
@@ -147,6 +155,7 @@ export const projects: Project[] = [
   },
   {
     id: "skyroute",
+    image: "/projects/skyroute.webp",
     title: "SkyRoute Analytics",
     org: "Aviation case study",
     description:
@@ -157,6 +166,7 @@ export const projects: Project[] = [
   },
   {
     id: "bpdp",
+    image: "/projects/bpdp.webp",
     title: "Coconut Plantation Digital Twin",
     org: "BPDP Student Research Competition",
     description:
@@ -229,6 +239,7 @@ export const projects: Project[] = [
   },
   {
     id: "smart-room",
+    image: "/projects/smart-room.webp",
     title: "Smart Room ESP32",
     org: "SMAN 19 Surabaya programming club",
     description:
@@ -300,6 +311,7 @@ export const projects: Project[] = [
   },
   {
     id: "profit-sharing",
+    image: "/projects/profit-sharing.webp",
     title: "Profit-Sharing Engine",
     org: "Cubiconia technical test",
     description:
