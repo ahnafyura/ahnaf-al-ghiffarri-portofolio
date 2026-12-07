@@ -160,7 +160,7 @@ export function ProjectBrowser() {
         </div>
 
         {results.length ? (
-          <ul className="grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
+          <ul className="grid gap-5 sm:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4">
             {results.map((p, i) => (
               <li key={p.id} className="pop-in" style={{ "--i": i % 9 } as React.CSSProperties}>
                 <ProjectCard project={p} showCategory />
