@@ -14,12 +14,12 @@ const cards: FloatCard[] = [
   {
     title: "Grand Champion",
     meta: "Indonesian Ship Contest 2026",
-    className: "left-[2%] top-[14%] w-44 sm:left-[6%] sm:w-52",
+    className: "left-[1%] top-[58%] w-36 sm:left-[6%] sm:top-[14%] sm:w-52",
   },
   {
     title: "Top 5 · UN AI Hackathon",
     meta: "Digital trade regulations",
-    className: "right-[2%] top-[10%] w-44 sm:right-[6%] sm:w-52",
+    className: "right-[1%] top-[42%] w-36 sm:right-[6%] sm:top-[10%] sm:w-52",
   },
   {
     title: "Full Stack Developer",
