@@ -45,7 +45,7 @@ export function Hero() {
         <div className="container-x relative text-center">
           <p className="eyebrow">{profile.headline}</p>
 
-          <h1 className="mx-auto mt-6 max-w-4xl font-display text-[2.9rem] leading-[1.02] tracking-tight sm:text-7xl lg:text-[5rem]">
+          <h1 className="mx-auto mt-6 max-w-4xl font-display text-[2.35rem] min-[400px]:text-[2.9rem] leading-[1.02] tracking-tight sm:text-7xl lg:text-[5rem]">
             Building systems that
             <br />
             <WarpWord word="see, move" /> <span className="italic">&amp; scale.</span>

@@ -8,7 +8,7 @@ export function Footer() {
         <h2 className="mt-4 max-w-2xl font-display text-5xl leading-[1.05] sm:text-6xl">
           Let&apos;s build something that <span className="italic aurora-text">works.</span>
         </h2>
-        <a href={`mailto:${profile.email}`} className="mt-8 inline-block break-all text-lg underline decoration-line underline-offset-4 hover:decoration-ink">
+        <a href={`mailto:${profile.email}`} className="mt-8 inline-block py-2 text-[0.95rem] underline decoration-line underline-offset-4 [overflow-wrap:anywhere] hover:decoration-ink min-[380px]:text-base sm:text-lg">
           {profile.email}
         </a>
         <ul className="mt-8 flex flex-wrap gap-3">
